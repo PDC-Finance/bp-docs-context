@@ -49,13 +49,13 @@
         "collect": {
           "@id": "https://example.com/terms#collect"
         },
-        "consigneeName": {  
+        "consigneeName": {
           "@id": "https://example.com/terms#consigneeName"
         },
         "toOrderOfText": {
           "@id": "https://example.com/terms#toOrderOfText"
         },
-        "notifyPartyName": {  
+        "notifyPartyName": {
           "@id": "https://example.com/terms#notifyPartyName"
         },
         "onwardInlandRouting": {
@@ -130,6 +130,27 @@
         },
         "termsOfCarriage": {
           "@id": "https://example.com/terms#termsOfCarriage"
+        },
+        "pdf_base64": {
+          "@id": "https://example.com/terms#pdf_base64",
+          "@container": "@set",
+          "@context": {
+            "attachments": {
+              "@id": "https://example.com/terms#attachments",
+              "@container": "@set",
+              "@context": {
+                "data": {
+                  "@id": "https://example.com/terms#data"
+                },
+                "filename": {
+                  "@id": "https://example.com/terms#filename"
+                },
+                "mimeType": {
+                  "@id": "https://example.com/terms#mimeType"
+                }
+              }
+            }
+          }
         }
       }
     }

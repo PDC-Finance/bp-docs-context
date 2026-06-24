@@ -80,6 +80,9 @@
                         "authorized_signatory_name": {
                             "@id": "https://example.com/terms#authorized_signatory_name"
                         },
+                        "designation_for_authorized_signatory": {
+                            "@id": "https://example.com/terms#designation_for_authorized_signatory"
+                        },
                         "signature": {
                             "@id": "https://example.com/terms#signature"
                         }
@@ -94,6 +97,9 @@
                         },
                         "authorized_signatory_name": {
                             "@id": "https://example.com/terms#authorized_signatory_name"
+                        },
+                        "designation_for_authorized_signatory": {
+                            "@id": "https://example.com/terms#designation_for_authorized_signatory"
                         },
                         "signature": {
                             "@id": "https://example.com/terms#signature"

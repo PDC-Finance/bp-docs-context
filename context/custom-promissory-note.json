@@ -1,0 +1,16 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@protected": true,
+    "CustomPromissoryNote": {
+      "@id": "https://example.com/terms#CustomPromissoryNote",
+      "@type": "@id",
+      "@context": {
+        "@protected": true,
+        "customPromissoryNote": {
+          "@id": "https://example.com/terms#customPromissoryNote"
+        }
+      }
+    }
+  }
+}

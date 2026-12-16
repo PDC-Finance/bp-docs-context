@@ -7,6 +7,54 @@
             "@type": "@id",
             "@context": {
                 "@protected": true,
+                "reference_no": {
+                    "@id": "https://example.com/terms#reference_no"
+                },
+                "send_to": {
+                    "@id": "https://example.com/terms#send_to"
+                },
+                "city": {
+                    "@id": "https://example.com/terms#city"
+                },
+                "country": {
+                    "@id": "https://example.com/terms#country"
+                },
+                "document_value": {
+                    "@id": "https://example.com/terms#document_value"
+                },
+                "credit_type": {
+                    "@id": "https://example.com/terms#credit_type"
+                },
+                "lc_no": {
+                    "@id": "https://example.com/terms#lc_no"
+                },
+                "issuing_bank_name": {
+                    "@id": "https://example.com/terms#issuing_bank_name"
+                },
+                "collection_type": {
+                    "@id": "https://example.com/terms#collection_type"
+                },
+                "da_days": {
+                    "@id": "https://example.com/terms#da_days"
+                },
+                "send_date": {
+                    "@id": "https://example.com/terms#send_date"
+                },
+                "beneficiary_name": {
+                    "@id": "https://example.com/terms#beneficiary_name"
+                },
+                "importer_name": {
+                    "@id": "https://example.com/terms#importer_name"
+                },
+                "exporter_name": {
+                    "@id": "https://example.com/terms#exporter_name"
+                },
+                "bl_number": {
+                    "@id": "https://example.com/terms#bl_number"
+                },
+                "signature": {
+                    "@id": "https://example.com/terms#signature"
+                },
                 "bankEpresentationCover": {
                     "@id": "https://example.com/terms#bankEpresentationCover",
                     "@container": "@set",
